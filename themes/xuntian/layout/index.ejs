@@ -11,7 +11,7 @@
       </h1>
       <p class="status-line"><span></span><span data-i18n="home.status">写软件，也拍照。</span></p>
       <p class="profile-lede" data-i18n="home.lede">
-        我关注产品级后端服务、平台工程、搜索推荐和工程效率，也用相机记录街道、晨昏、自然光和那些不太会重复出现的瞬间。
+        我关注产品级后端服务、平台工程和工程效率，也曾做过搜索推荐。也用相机记录街道、晨昏、自然光，以及那些不太会重复出现的瞬间。
       </p>
       <div class="quick-links">
         <a href="<%- url_for('/resume') %>" data-i18n="home.resume">看简历</a>
@@ -22,7 +22,7 @@
     <div class="profile-stats" aria-label="Profile stats">
       <div><strong>2021</strong><span data-i18n="home.stats.microsoft">加入微软</span></div>
       <div><strong><%= site.posts.length %></strong><span data-i18n="home.stats.posts">篇文章</span></div>
-      <div><strong>05</strong><span data-i18n="home.stats.frames">张精选照片</span></div>
+      <div><strong>10</strong><span data-i18n="home.stats.frames">张精选照片</span></div>
       <div class="mini-grid" aria-hidden="true">
         <% for (var i = 0; i < 35; i++) { %>
           <span class="heat heat-<%= (i * 7 + 3) % 5 %>"></span>
@@ -38,12 +38,12 @@
         <h2 data-i18n="home.about.title">一个工程师和摄影师的工作台</h2>
       </div>
       <p data-i18n="home.about.body">
-        这个站点不是简历的包装壳，而是一个更长期的索引：代码、系统、写作、城市和影像都放在同一个空间里。技术页面保持密度，摄影页面保留呼吸感。
+        这个站点不是简历的包装壳，而是一个更长期的索引。代码、系统、写作、城市和影像放在同一个空间里：技术页面保持密度，摄影页面保留呼吸感。
       </p>
     </div>
     <div class="section-card metric-card">
       <span>backend</span>
-      <strong>C++ / Python / Service</strong>
+      <strong>C# / Python / C++</strong>
       <p data-i18n="home.metric.backend">后端服务、平台能力、数据流和质量验证。</p>
     </div>
     <div class="section-card metric-card">
