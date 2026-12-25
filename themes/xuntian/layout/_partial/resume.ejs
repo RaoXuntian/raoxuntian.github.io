@@ -10,8 +10,8 @@
   <section class="resume-hero-card">
     <div>
       <h2><span data-lang-panel="zh">饶巡天</span><span data-lang-panel="en">Xuntian Rao</span></h2>
-      <p class="accent" data-i18n="resume.role">软件工程师 · 后端服务 / 平台工程 / 推荐系统</p>
-      <p data-i18n="resume.summary">计算机技术硕士，现居上海，任职于微软。过往经历覆盖产品级后端服务、搜索推荐系统、机器学习工程化与数据处理，习惯把复杂需求拆成可交付、可维护、可验证的工程链路。</p>
+      <p class="accent" data-i18n="resume.role">软件工程师 · 后端服务 / 平台工程</p>
+      <p data-i18n="resume.summary">计算机技术硕士，现居上海，任职于微软。2021 年起先后参与 Microsoft Purview Integration Runtime 的计算基础设施，以及 Outlook Copilot 相关后端服务；再往前有视频推荐与搜索的实习经历。习惯把复杂需求拆成可交付、可维护、可验证的工程链路。</p>
     </div>
     <div class="resume-contact-list">
       <a href="mailto:377844918@qq.com">377844918@qq.com</a>
@@ -28,9 +28,9 @@
         <h2 data-i18n="resume.profile.title">个人概览</h2>
       </div>
       <div class="three-up">
-        <div><strong data-i18n="resume.profile.one.title">服务工程</strong><p data-i18n="resume.profile.one.body">面向真实产品场景做后端服务研发，关注接口、数据流、异常处理、上线验证和长期维护。</p></div>
-        <div><strong data-i18n="resume.profile.two.title">工程交付</strong><p data-i18n="resume.profile.two.body">从需求澄清到实现、测试、发布和问题跟进，保持清晰的工程节奏和跨团队沟通。</p></div>
-        <div><strong data-i18n="resume.profile.three.title">推荐与搜索</strong><p data-i18n="resume.profile.three.body">在视频推荐搜索实习和研究生论文中积累召回、排序、模型服务和数据处理经验。</p></div>
+        <div><strong data-i18n="resume.profile.one.title">服务工程</strong><p data-i18n="resume.profile.one.body">面向真实产品场景做后端服务，包括 Outlook Copilot 相关的邮件与附件处理，以及更早的平台服务；关注接口、数据流、异常处理、上线验证和长期维护。</p></div>
+        <div><strong data-i18n="resume.profile.two.title">平台工程</strong><p data-i18n="resume.profile.two.body">在 Microsoft Purview Integration Runtime 上做过任务路由、跨区域调度、跨云支持和 Kubernetes 集群升级，并把监控、回归检测和质量工具接入日常交付。</p></div>
+        <div><strong data-i18n="resume.profile.three.title">推荐与搜索</strong><p data-i18n="resume.profile.three.body">在 OPPO 视频推荐与搜索实习中积累召回、排序、模型服务和数据处理经验。</p></div>
       </div>
     </div>
 
@@ -40,14 +40,27 @@
         <h2 data-i18n="resume.experience.title">工作经历</h2>
       </div>
       <div class="timeline-item">
-        <time>2021 - <span data-i18n="resume.present">至今</span></time>
+        <time>2025.01 - <span data-i18n="resume.present">至今</span></time>
         <div>
-          <h3 data-i18n="resume.microsoft.title">微软</h3>
-          <p class="accent" data-i18n="resume.microsoft.role">软件工程师 · 上海</p>
+          <h3 data-i18n="resume.microsoft.ols.title">微软 · Outlook Copilot Service</h3>
+          <p class="accent" data-i18n="resume.microsoft.ols.role">软件工程师 · Outlook Copilot Service · 上海</p>
           <ul>
-            <li data-i18n="resume.microsoft.one">参与微软上海研发团队的软件工程工作，围绕产品级后端服务和平台能力进行设计、开发、验证与维护。</li>
-            <li data-i18n="resume.microsoft.two">将需求拆解为可落地的工程任务，推进接口实现、数据流处理、质量验证、上线跟进和后续迭代。</li>
-            <li data-i18n="resume.microsoft.three">与跨团队工程伙伴协作，关注服务可靠性、代码可维护性、发布风险控制和真实用户场景下的交付质量。</li>
+            <li data-i18n="resume.microsoft.ols.one">参与 Outlook Copilot 相关后端服务，负责邮件与附件获取、长文本处理，以及消息和日历类附件的摘要与问答。</li>
+            <li data-i18n="resume.microsoft.ols.two">将长邮件与附件的 token 截断方案发布到正式环境，使附件截断率从约 13% 降到约 5.6%，明确查询场景下的邮件截断率从 1.5% 降到接近 0。</li>
+            <li data-i18n="resume.microsoft.ols.three">在敏感标签与邮件/附件获取相关问题上承担团队内的主要接口，直接处理 5 起相关事故，并从另外 4 起中补充理解；识别 5 个问题，其中 3 个通过修复或跨团队沟通落地。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <time>2021.09 - 2024.12</time>
+        <div>
+          <h3 data-i18n="resume.microsoft.ir.title">微软 · Microsoft Purview Integration Runtime</h3>
+          <p class="accent" data-i18n="resume.microsoft.ir.role">软件工程师 · Microsoft Purview 计算基础设施（Integration Runtime）· 上海</p>
+          <ul>
+            <li data-i18n="resume.microsoft.ir.one">参与 Microsoft Purview Integration Runtime 的计算基础设施与工作负载服务，覆盖任务路由、跨区域调度，以及从 Azure 到 AWS 的跨云支持。</li>
+            <li data-i18n="resume.microsoft.ir.two">推动 AKS / EKS 升级的工具和流程：编写升级工具、制定常规升级计划、检查废弃的 Kubernetes API，并协助所负责集群完成自动升级。</li>
+            <li data-i18n="resume.microsoft.ir.three">修复心跳或保活失败导致的任务重复领取问题，使运行超过一天的任务「恰好执行一次」的成功率从 94.44% 提升到 99.18%，并补上回归检测与告警。</li>
+            <li data-i18n="resume.microsoft.ir.four">把代码覆盖率和静态分析接入研发流程，Compute_Infra 仓库的严重或阻断问题从 600 以上降到 120 以下，覆盖率提升到 60% 以上。</li>
           </ul>
         </div>
       </div>
@@ -76,7 +89,7 @@
     <div class="section-card">
       <div class="section-heading compact"><p>04 / stack</p><h2 data-i18n="resume.skills.title">技术能力</h2></div>
       <div class="chip-cloud">
-        <span>C++</span><span>Python</span><span>Backend</span><span>Linux</span><span>Git</span><span>MySQL</span><span>MongoDB</span><span>protobuf</span><span>TensorFlow</span><span>Service Engineering</span><span>Recommendation</span><span>Search</span>
+        <span>C#</span><span>.NET</span><span>Azure</span><span>Kubernetes</span><span>Kusto</span><span>C++</span><span>Python</span><span>Linux</span><span>Git</span><span>protobuf</span><span>TensorFlow</span><span>Backend</span><span>Platform Engineering</span><span>Recommendation</span><span>Search</span>
       </div>
     </div>
   </section>

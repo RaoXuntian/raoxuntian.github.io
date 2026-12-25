@@ -3,7 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="<%= config.description || 'Xuntian Rao portfolio, writing, resume and photography.' %>">
+  <%
+    var canonicalUrl = url.replace(/index\.html$/, '');
+    var ogImage = page.cover || (page.photos && page.photos.length ? page.photos : null);
+    if (!ogImage && !(page.content && page.content.indexOf('<img') !== -1)) ogImage = theme.favicon;
+  %>
+  <link rel="canonical" href="<%- canonicalUrl %>">
+  <%- open_graph({ url: canonicalUrl, image: ogImage || undefined }) %>
   <title><% if (page.title){ %><%= page.title %> | <% } %><%= config.title %></title>
   <% if (theme.favicon){ %>
     <link rel="icon" href="<%- url_for(theme.favicon) %>">

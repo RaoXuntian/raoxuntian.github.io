@@ -455,11 +455,19 @@ html[data-lang="en"] [data-lang-panel="en"] {
 .photo-grid img {
   display: block;
   width: 100%;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
+  height: auto;
   border: 1px solid var(--border);
   border-radius: 6px;
   background: var(--panel-soft);
+}
+
+.photo-strip img {
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.photo-grid img {
+  object-fit: contain;
 }
 
 .link-row {
@@ -570,7 +578,7 @@ html[data-lang="en"] [data-lang-panel="en"] {
 
 .timeline-item {
   display: grid;
-  grid-template-columns: 120px minmax(0, 1fr);
+  grid-template-columns: 148px minmax(0, 1fr);
   gap: 18px;
   padding-top: 18px;
   border-top: 1px solid var(--border-soft);
@@ -631,8 +639,8 @@ html[data-lang="en"] [data-lang-panel="en"] {
 .photo-feature img {
   display: block;
   width: 100%;
-  height: 520px;
-  object-fit: cover;
+  height: auto;
+  object-fit: contain;
   border: 1px solid var(--border);
   border-radius: 8px;
 }
@@ -698,9 +706,13 @@ html[data-lang="en"] [data-lang-panel="en"] {
 }
 
 .photo-entry-cover img {
-  width: 100%;
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
   max-height: 680px;
-  object-fit: cover;
+  margin-inline: auto;
+  object-fit: contain;
   border-radius: 8px;
 }
 
@@ -854,10 +866,6 @@ html[data-lang="en"] [data-lang-panel="en"] {
   .profile-stats {
     max-width: 420px;
   }
-
-  .photo-feature img {
-    height: 420px;
-  }
 }
 
 @media (max-width: 720px) {
@@ -896,10 +904,6 @@ html[data-lang="en"] [data-lang-panel="en"] {
 
   .page-title.with-actions {
     display: grid;
-  }
-
-  .photo-feature img {
-    height: 360px;
   }
 
   .brand-copy em {
